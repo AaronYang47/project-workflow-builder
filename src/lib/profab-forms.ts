@@ -3333,10 +3333,11 @@ export const PROFAB_FORMS: ProfabFormDefinition[] = [
     type: "Task",
     profile: "notice",
     description:
-      "Client notice of a formal performance, timeline, quality, or communication concern.",
-    focusLabel: "Concern, facts, contract reference, requested remedy, and urgency",
-    responsibleRole: "Client / Project Management",
-    approvalRoles: ["Client"],
+      "ProFab notice to a subcontractor of a quality, schedule, safety, document, material, or site concern, with the subcontractor response and ProFab closure.",
+    focusLabel:
+      "Concern type, facts, required action and deadline, subcontractor response, and closure",
+    responsibleRole: "Project Management",
+    approvalRoles: ["Management", "Subcontractor"],
     defaultApplicability: "Triggered",
     ...indexOnly,
   }),
@@ -3357,7 +3358,7 @@ export const PROFAB_FORMS: ProfabFormDefinition[] = [
     type: "Task",
     profile: "notice",
     description:
-      "Builder response, corrective action, ownership, timing, and resolution of a client NOC.",
+      "ProFab response to a notice of concern received from the owner or general contractor.",
     focusLabel: "NOC reference, response position, corrective plan, and closure evidence",
     responsibleRole: "Project Management / Management",
     approvalRoles: ["Management", "Client"],

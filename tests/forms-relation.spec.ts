@@ -25,7 +25,7 @@ test("the integrated Studio maps, assigns and downloads its issued forms", async
 
   await page.getByRole("button", { name: "Workflow map" }).click();
   await expect(page.getByRole("heading", { name: "All forms" })).toBeVisible();
-  await expect(page.locator(".react-flow__node-form")).toHaveCount(38);
+  await expect(page.locator(".react-flow__node-form")).toHaveCount(39);
   await page.getByRole("button", { name: /Conflicts & review/ }).click();
   await expect(page.getByRole("heading", { name: "Conflicts & review" })).toBeVisible();
   await page.getByRole("button", { name: "PDF", exact: true }).click();

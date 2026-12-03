@@ -25,7 +25,9 @@ export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
         "content-disposition": `attachment; filename="${name}"`,
         "content-type": file.endsWith(".xlsx")
           ? "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
-          : "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          : file.endsWith(".pdf")
+            ? "application/pdf"
+            : "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
         "x-content-type-options": "nosniff",
       },
     });
