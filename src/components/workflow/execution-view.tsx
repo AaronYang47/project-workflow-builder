@@ -23,6 +23,8 @@ import {
   CustomerSelectionForm,
   customerFormIsComplete,
 } from "@/components/workflow/customer-selection-form";
+import { AssignedForms } from "./assigned-forms";
+import { FormsRelationLink } from "./forms-relation-link";
 import { AddDocumentModal } from "./execution/add-document-modal";
 import type { DocRecord } from "./execution/doc-record";
 import { DOCUMENT_BOX_THEMES, DocumentBox } from "./execution/document-box";
@@ -678,6 +680,12 @@ export function ExecutionView({
         data-testid="required-file-checklist"
         className="flex-1 min-h-0 overflow-y-auto p-3 sm:p-4 lg:p-5"
       >
+        <div className="mb-4 rounded-lg border bg-card">
+          <div className="p-2">
+            <FormsRelationLink department={nodeId} phase={owningL1Node?.id} />
+          </div>
+          <AssignedForms department={nodeId} />
+        </div>
         {conditionItems.length > 0 &&
         customLegalDocs.length + customCustomerDocs.length + customSupportingDocs.length === 0 ? (
           <div className="mb-4 rounded-xl border bg-card p-3">

@@ -2,6 +2,7 @@ import {
   fileForbidden,
   filePrefix,
   isLegacyFileOwner,
+  issuedFormsPrefix,
   mayAccessFile,
   requireFileUser,
 } from "../_file-access";
@@ -32,7 +33,7 @@ export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
       : null;
     const objects = [
       ...own.objects,
-      ...(legacy?.objects.filter((obj) => !obj.key.startsWith("users/")) || []),
+      ...(legacy?.objects.filter((obj) => !obj.key.startsWith("users/") && !obj.key.startsWith(issuedFormsPrefix)) || []),
     ];
     const files = objects.map((obj) => {
       const meta = obj.customMetadata || {};

@@ -1,4 +1,4 @@
-import { filePrefix, isLegacyFileOwner } from "../_file-access";
+import { filePrefix, isLegacyFileOwner, issuedFormsPrefix } from "../_file-access";
 import { falconDb } from "../_falcon-customers";
 import { hashPassword, json, readJson, requireUser, secureEqual, sessionCookie } from "../_lib";
 import { ensureSalesLeadsSchema } from "../_leads";
@@ -15,7 +15,9 @@ async function deleteFiles(bucket: R2Bucket, userId: string, includeLegacy: bool
       keys.push(
         ...page.objects
           .map((object) => object.key)
-          .filter((key) => prefix || !key.startsWith("users/")),
+          .filter(
+            (key) => prefix || (!key.startsWith("users/") && !key.startsWith(issuedFormsPrefix)),
+          ),
       );
       cursor = page.truncated ? page.cursor : undefined;
     } while (cursor);

@@ -2,6 +2,8 @@
 
 import { useMemo, useState } from "react";
 import { ArrowRight, GripVertical, ListChecks, Pencil, Plus } from "lucide-react";
+import { AssignedForms } from "./assigned-forms";
+import { FormsRelationLink } from "./forms-relation-link";
 import { TopToolbar } from "./top-toolbar";
 import { AuthGate } from "./auth-gate";
 import { beginReleaseConditionDrag } from "@/lib/release-condition-drag";
@@ -326,7 +328,8 @@ export function ReleaseConditionsWorkspace() {
               aria-label="Department condition board"
               className="flex min-h-0 min-w-0 flex-1 flex-col"
             >
-              <div className="flex shrink-0 items-center justify-between border-b px-3 py-2 lg:justify-end lg:px-5">
+              <div className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-b px-3 py-2 lg:px-5">
+                <FormsRelationLink />
                 <button
                   type="button"
                   data-mobile-inbox-toggle
@@ -410,6 +413,7 @@ export function ReleaseConditionsWorkspace() {
                               </span>
                             </button>
                             <div className="flex shrink-0 items-center gap-1">
+                              <FormsRelationLink department={chapter.id} view="assignments">Forms</FormsRelationLink>
                               {chapter.type === "general" ? (
                                 <button
                                   type="button"
@@ -426,6 +430,7 @@ export function ReleaseConditionsWorkspace() {
                             </div>
                           </div>
                         </div>
+                        <AssignedForms department={chapter.id} />
                         {editingChapterId === chapter.id ? (
                           <div className="shrink-0 p-2">{chapterForm("edit")}</div>
                         ) : null}

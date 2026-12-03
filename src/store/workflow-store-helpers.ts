@@ -94,6 +94,8 @@ export function isViewOnlyFileChange(current: WorkflowFile, next: WorkflowFile |
   if (!next) return false;
   return (
     current.graph === next.graph &&
+    current.formAssignments === next.formAssignments &&
+    current.formRelationDrafts === next.formRelationDrafts &&
     current.calendar === next.calendar &&
     current.releaseConditionInbox === next.releaseConditionInbox &&
     current.execution === next.execution &&

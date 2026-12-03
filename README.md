@@ -21,6 +21,19 @@ The current Cloudflare Pages deployment is available at:
 
 See [`USING-PROFAB-WORKFLOW.md`](./USING-PROFAB-WORKFLOW.md) for operating instructions. Remaining business confirmations are tracked in [`TODO-PROFAB-WORKFLOW.md`](./TODO-PROFAB-WORKFLOW.md).
 
+## L3 Forms’ Relation
+
+Open **L3 · Conditions → Forms’ Relation** in the active Falcon project. The Relationship Studio’s **Project forms** page assigns an issued form to an L1 phase and one of its linked department chapters. On phones, use **Assign**. Assignments appear on the department’s L3 card and execution page. Assignments, section drafts, and draft step numbers are stored in the project workflow.
+
+Falcon serves issued templates through its authenticated file API. The release catalog supplies the form codes, filenames, and expected hashes for the current templates in the local `Forms/` folder. To provision the private download library, run the following from the repository root with the approved release directory.
+
+```sh
+node scripts/sync-forms-library.mjs "/path/to/issued-release"
+node scripts/publish-issued-forms.mjs --local
+```
+
+Use the publisher’s `--remote` mode during an authorized release to provision production R2. It uploads only the catalog’s hash-verified templates. The separate internal pricing workbook stays outside the downloadable catalog.
+
 ## Key shortcuts
 
 | Shortcut | Action |

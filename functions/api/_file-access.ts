@@ -1,5 +1,6 @@
 import { json, requireUser } from "./_lib";
 
+export const issuedFormsPrefix = "issued-forms/";
 export const filePrefix = (userId: string) => `users/${userId}/`;
 
 export const requireFileUser = async (request: Request, env: Env) => {
@@ -25,7 +26,7 @@ export const isLegacyFileOwner = async (db: D1Database, userId: string) => {
 
 export const mayAccessFile = async (db: D1Database, userId: string, key: string) => {
   if (key.startsWith(filePrefix(userId))) return true;
-  if (key.startsWith("users/")) return false;
+  if (key.startsWith("users/") || key.startsWith(issuedFormsPrefix)) return false;
   return isLegacyFileOwner(db, userId);
 };
 

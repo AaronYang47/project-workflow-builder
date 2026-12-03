@@ -550,7 +550,23 @@ export interface ScheduleCalendar {
   dayOffColors?: Partial<Record<"weekend" | "statutory" | "shutdown", string>>;
 }
 
+export type FormAssignment = {
+  code: string;
+  phaseId: string;
+  departmentNodeId: string;
+};
+
 export interface WorkflowFile {
+  /** Issued form references assigned to a department chapter and an L1 phase. */
+  formAssignments?: FormAssignment[];
+  formRelationDrafts?: {
+    steps: Record<string, string>;
+    modules: Record<
+      string,
+      { code: string; port: string; label: string; en: string; fr: string; reason: string }
+    >;
+    history: { id: string; at: string; label: string }[];
+  };
   graph: WorkflowGraph;
   layout: CanvasLayout;
   /** Conditions drafted before they are assigned to an L2 chapter. */

@@ -25,3 +25,6 @@ test-results/
 * [0-9].ts
 * [0-9].tsx
 * [0-9].db-journal
+
+# Current issued templates and private pricing workbook.
+/Forms/
