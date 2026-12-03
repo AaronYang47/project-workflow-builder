@@ -146,6 +146,20 @@ function overview(pdf, list, steps, catalog) {
     font(pdf, 9.3, "normal", muted);
     text(pdf, `${meta.label} · ${list.filter((edge) => edge.function === key).length}`, x + 17, yy);
   });
+  // The matrix draws a cell white with an outline when its links span several functions.
+  const mixed = [...cells.values()].filter(
+    (links) =>
+      !links.some(
+        (edge) => edge.kind === "review" || edge.kind === "conflict" || anchorWarning(edge, ports),
+      ) && new Set(links.map((edge) => edge.function)).size > 1,
+  ).length;
+  const yy = 454 + 6 * 19;
+  box(pdf, side, yy - 8, 11, 11, "#ffffff");
+  pdf.setDrawColor(ink);
+  pdf.setLineWidth(0.8);
+  pdf.rect(side + 0.4, yy - 7.6, 10.2, 10.2, "S");
+  font(pdf, 9.3, "normal", muted);
+  text(pdf, `Mixed functions (matrix cells) · ${mixed}`, side + 17, yy);
 }
 
 const needsReview = (edge, ports) =>
