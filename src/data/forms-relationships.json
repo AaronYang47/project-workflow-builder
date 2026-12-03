@@ -426,7 +426,7 @@
       "fromLabel": "§§1–4 · definitions, transfer and use of information",
       "toLabel": "§4 incorporated documents and §22.1 personal information",
       "kind": "reference",
-      "description": "The NDA is listed separately in the SA documents. Review its information-use terms with SA §22.1.",
+      "description": "The NDA is listed separately in the SA documents. SA §22.1 governs personal information; the NDA keeps governing the confidential information it covers.",
       "review": null,
       "fromKey": "NDA-p1",
       "toKey": "SA-p1",
@@ -440,7 +440,7 @@
       "fromLabel": "Confidential Information and obligations",
       "toLabel": "§§4.1, 4.9 · confidentiality and personal information",
       "kind": "handoff",
-      "description": "Review the overlapping provisions when an LOI accompanies the NDA.",
+      "description": "When an LOI accompanies the NDA, LOI §4.1 defers to the signed NDA for the information it covers.",
       "review": null,
       "fromKey": "NDA-p2",
       "toKey": "LOI-p1",
@@ -448,67 +448,46 @@
       "basis": "Workflow mapping"
     },
     {
-      "id": "R07",
+      "id": "X56",
       "source": "AL",
       "target": "CEC",
       "fromLabel": "§A · Wall and ceiling assemblies",
       "toLabel": "§§5.4–5.10 · roof, ceiling and wall inclusion tables",
-      "kind": "review",
-      "description": "The AL is the standard baseline. Engineering confirms the priced scope, layer order and required ratings.",
-      "review": {
-        "title": "Roof, ceiling and wall scope",
-        "owner": "Engineering",
-        "status": "Review required",
-        "left": "",
-        "right": "",
-        "action": "Verify priced scope, layer order and required ratings against the approved engineering set."
-      },
+      "kind": "reference",
+      "description": "The CEC FRR ceiling and exterior wall layers match the AL ceiling cassette and FRR exterior wall. NA rows are standard types not used in this estimate. Engineering confirms the assemblies for each project (AL §C).",
+      "review": null,
       "fromKey": "AL-p1",
       "toKey": "CEC-p1",
       "function": "design",
-      "basis": "Scope or term comparison"
+      "basis": "Source cross-reference"
     },
     {
-      "id": "R08",
+      "id": "X57",
       "source": "AL",
       "target": "CEC",
       "fromLabel": "§B · Mate-Line Wall and Above Foundation",
       "toLabel": "§§5.11–5.13 · mate-line and floor tables",
-      "kind": "review",
-      "description": "Compare the layers. The marked §5.12 sheathing and joists match the AL. Confirm the NA entries and project standard between-floor detail.",
-      "review": {
-        "title": "Mate-line and floor layers",
-        "owner": "Engineering",
-        "status": "Review required",
-        "left": "",
-        "right": "",
-        "action": "Confirm the NA entries and the project-specific standard assembly."
-      },
+      "kind": "reference",
+      "description": "The CEC mate-line and floor-above-foundation layers match the AL. NA rows are layers not used in this estimate. Engineering confirms the assemblies for each project (AL §C).",
+      "review": null,
       "fromKey": "AL-p2",
       "toKey": "CEC-p2",
       "function": "design",
-      "basis": "Scope or term comparison"
+      "basis": "Source cross-reference"
     },
     {
-      "id": "R09",
+      "id": "X58",
       "source": "AL",
       "target": "CEC",
       "fromLabel": "§B · Floor, Between Levels and §C Technical Note",
       "toLabel": "§5.14 · between floors, FRR",
-      "kind": "review",
-      "description": "The shared sheathing, joists and batt agree. Verify the additional stack and rated assembly with Engineering.",
-      "review": {
-        "title": "Rated between-floor assembly",
-        "owner": "Engineering",
-        "status": "Review required",
-        "left": "",
-        "right": "",
-        "action": "Verify the extra stack and rating in the complete project assembly."
-      },
+      "kind": "reference",
+      "description": "CEC §5.14 is the AL floor between levels plus the AL ceiling cassette, rated F9c (1 h, STC 52). Engineering confirms the rating for each project (AL §C).",
+      "review": null,
       "fromKey": "AL-p3",
       "toKey": "CEC-p3",
       "function": "design",
-      "basis": "Scope or term comparison"
+      "basis": "Source cross-reference"
     },
     {
       "id": "R10",
@@ -819,47 +798,32 @@
       "basis": "Documented requirement"
     },
     {
-      "id": "R34",
+      "id": "X59",
       "source": "CEC",
       "target": "SA",
       "fromLabel": "§12 · Indicative payment terms, to match SA §5.2",
       "toLabel": "§5.2 · Payment schedule",
-      "kind": "review",
-      "description": "CEC §12 is indicative and must match SA §5.2. Both now use the same factory milestones; SA §5.2 adds a final payment (holdback) and leaves the percentages blank.",
-      "review": {
-        "title": "Project payment schedule reconciliation",
-        "owner": "Finance / management",
-        "status": "Review required",
-        "left": "CEC §12 (indicative): 25% at signing, 25% at purchasing, 25% at end of production, 25% before module pickup.",
-        "right": "SA §5.2: the same four milestones plus 5. Final payment (holdback, if any). Percentages and amounts are blank.",
-        "action": "Fill SA §5.2 before signature so milestones 1–4 match CEC §12, and decide whether the holdback comes out of the last installment.",
-        "notePages": [11]
-      },
+      "kind": "reference",
+      "description": "CEC §12 is indicative and says a signed sale follows SA §5.2. Both use the same factory and pickup milestones; SA §5.2 adds the final payment (holdback). Percentages are filled per project before signing.",
+      "review": null,
       "fromKey": "CEC-p8",
       "toKey": "SA-p8",
       "function": "payment",
-      "basis": "Documented discrepancy"
+      "basis": "Source cross-reference"
     },
     {
-      "id": "R35",
+      "id": "X60",
       "source": "WMA",
       "target": "SA",
       "fromLabel": "§4 · Exclusions and SA §16 reference",
       "toLabel": "§16 warranties and limitations",
-      "kind": "review",
-      "description": "The templates cross-reference one another. Contract review must reconcile applicable GCR language, exclusions and notice.",
-      "review": {
-        "title": "Warranty and notice alignment",
-        "owner": "Contract review",
-        "status": "Review required",
-        "left": "WMA §2 sets warranty commencement, and §4 sets exclusions and a cosmetic notice window.",
-        "right": "SA §16 governs warranty and limitations, including GCR where applicable.",
-        "action": "Confirm applicable coverage and notice language before issuing the template."
-      },
+      "kind": "reference",
+      "description": "WMA §4 exclusions apply in addition to SA §16, and SA §16 places the warranty terms in the WMA. GCR coverage is preserved where the project is registered.",
+      "review": null,
       "fromKey": "WMA-p1",
       "toKey": "SA-p9",
       "function": "warranty",
-      "basis": "Scope or term comparison"
+      "basis": "Source cross-reference"
     },
     {
       "id": "R36",
@@ -1310,25 +1274,18 @@
       "basis": "Workflow mapping"
     },
     {
-      "id": "R75",
+      "id": "X61",
       "source": "SOW",
       "target": "SA",
       "fromLabel": "§9.4 · factory and contracted offsite insurance",
       "toLabel": "§14.3.2 · Manufacturer’s Insurance",
-      "kind": "review",
-      "description": "SOW §9.4 now points to Manufacturer’s Insurance at SA §14.3.2. Confirm which services are expressly contracted and whether the proposed insurance covers them.",
-      "review": {
-        "title": "Offsite insurance coverage review",
-        "owner": "Insurance / contract review",
-        "status": "Review required",
-        "left": "SOW §9.4 points to SA §14.3.2 for Manufacturer’s Insurance.",
-        "right": "SA §14.3.2 applies while transport, setting and finishing expressly included under SA §§3 and 26 and the signed SOW are performed.",
-        "action": "Confirm coverage and the contractual trigger with the insurance reviewer."
-      },
+      "kind": "reference",
+      "description": "SOW §9.4 sends offsite Manufacturer services to SA §14.3.2, which requires insurance only while those contracted services are performed. Coverage is confirmed per project.",
+      "review": null,
       "fromKey": "SOW-p8",
       "toKey": "SA-p17",
       "function": "contract",
-      "basis": "Scope or term comparison"
+      "basis": "Source cross-reference"
     },
     {
       "id": "S01",
@@ -3179,6 +3136,13 @@
       "label": "§4 incorporated documents and §22.1 personal information",
       "records": [
         {
+          "address": "Table 10 · row 1",
+          "cells": [
+            "Les documents suivants sont incorporés par référence et font partie intégrante du présent Contrat, sous réserve de l’ordre de préséance cidessus :",
+            "The following documents are incorporated by reference and form an integral part of this Agreement, subject to the order of precedence set out above:"
+          ]
+        },
+        {
           "address": "Table 13 · row 142",
           "cells": [
             "22.1. Protection des renseignements personnels : chaque Partie s’engage à recueillir, utiliser, communiquer et conserver tout renseignement personnel échangé dans le cadre du présent Contrat conformément aux lois applicables en matière de protection des renseignements personnels (incluant la Loi sur la protection des renseignements personnels dans le secteur privé au Québec et la LPRPDE au niveau fédéral, le cas échéant).",
@@ -3187,7 +3151,7 @@
         }
       ],
       "expectedCount": 2,
-      "anchorStatus": "partial",
+      "anchorStatus": "current",
       "highlights": []
     },
     "SA-p2": {
@@ -3201,10 +3165,10 @@
           ]
         },
         {
-          "address": "Table 13 · row 156",
+          "address": "Table 13 · row 91",
           "cells": [
-            "26.1. Tout service de transport, de levage par grue, de mise en place, d’installation, de finition ou toute autre activité liée au chantier fourni par le Fabricant est optionnel et ne s’applique que s’il est expressément identifié aux Termes et conditions spéciaux et à la Portée des travaux.",
-            "26.1. Any transportation, craning, setting, installation, finishing, or site-related services provided by the Manufacturer are optional and shall apply only if expressly identified in the Special Terms and Conditions and the Scope of Work."
+            "14.2. Transfert de Propriété et Risque de Perte :",
+            "14.2. Transfer of Title and Risk of Loss:"
           ]
         },
         {
@@ -3213,15 +3177,37 @@
             "14.2.1. Vente FOB cour du Fabricant (sans livraison ni installation)",
             "14.2.1. FOB Manufacturer’s Yard (no delivery or installation)"
           ]
+        },
+        {
+          "address": "Table 13 · row 156",
+          "cells": [
+            "26.1. Tout service de transport, de levage par grue, de mise en place, d’installation, de finition ou toute autre activité liée au chantier fourni par le Fabricant est optionnel et ne s’applique que s’il est expressément identifié aux Termes et conditions spéciaux et à la Portée des travaux.",
+            "26.1. Any transportation, craning, setting, installation, finishing, or site-related services provided by the Manufacturer are optional and shall apply only if expressly identified in the Special Terms and Conditions and the Scope of Work."
+          ]
         }
       ],
       "expectedCount": 4,
-      "anchorStatus": "partial",
+      "anchorStatus": "current",
       "highlights": []
     },
     "SA-p3": {
       "label": "Cover, §3 scope and §11 delivery schedule",
       "records": [
+        {
+          "address": "Table 4 · row 4",
+          "cells": [
+            "Créneau indicatif de collecte / livraison (art. 11) :",
+            "[yyyy.mm.dd] – [yyyy.mm.dd]",
+            "Target pickup / delivery window (§11):"
+          ]
+        },
+        {
+          "address": "Table 6 · row 1",
+          "cells": [
+            "3. NATURE DU CONTRAT ET BASE PAR DÉFAUT DE LA VENTE.",
+            "3. NATURE OF AGREEMENT AND DEFAULT BASIS OF SALE."
+          ]
+        },
         {
           "address": "Table 6 · row 2",
           "cells": [
@@ -3230,19 +3216,19 @@
           ]
         },
         {
+          "address": "Table 13 · row 57",
+          "cells": ["11. CALENDRIER DE LIVRAISON.", "11. DELIVERY SCHEDULE."]
+        },
+        {
           "address": "Table 13 · row 156",
           "cells": [
             "26.1. Tout service de transport, de levage par grue, de mise en place, d’installation, de finition ou toute autre activité liée au chantier fourni par le Fabricant est optionnel et ne s’applique que s’il est expressément identifié aux Termes et conditions spéciaux et à la Portée des travaux.",
             "26.1. Any transportation, craning, setting, installation, finishing, or site-related services provided by the Manufacturer are optional and shall apply only if expressly identified in the Special Terms and Conditions and the Scope of Work."
           ]
-        },
-        {
-          "address": "Table 13 · row 57",
-          "cells": ["11. CALENDRIER DE LIVRAISON.", "11. DELIVERY SCHEDULE."]
         }
       ],
       "expectedCount": 5,
-      "anchorStatus": "partial",
+      "anchorStatus": "current",
       "highlights": []
     },
     "SA-p4": {
@@ -3420,15 +3406,26 @@
         {
           "address": "Table 7 · row 2",
           "cells": ["4.1. Ordre de préséance :", "4.1. Order of Precedence:"]
+        },
+        {
+          "address": "Table 10 · row 1",
+          "cells": [
+            "Les documents suivants sont incorporés par référence et font partie intégrante du présent Contrat, sous réserve de l’ordre de préséance cidessus :",
+            "The following documents are incorporated by reference and form an integral part of this Agreement, subject to the order of precedence set out above:"
+          ]
         }
       ],
       "expectedCount": 2,
-      "anchorStatus": "partial",
+      "anchorStatus": "current",
       "highlights": []
     },
     "SA-p11": {
       "label": "§§4.1 and 9 · priority and priced changes",
       "records": [
+        {
+          "address": "Table 7 · row 2",
+          "cells": ["4.1. Ordre de préséance :", "4.1. Order of Precedence:"]
+        },
         {
           "address": "Table 13 · row 44",
           "cells": [
@@ -3445,7 +3442,7 @@
         }
       ],
       "expectedCount": 3,
-      "anchorStatus": "partial",
+      "anchorStatus": "current",
       "highlights": []
     },
     "SA-p12": {
@@ -3457,6 +3454,10 @@
             "Pour plus de certitude, sauf indication expresse contraire prévue aux Termes et conditions spéciaux ou à la Portée des travaux, le présent Contrat porte sur la fabrication et la vente des Modules sur une base FOB cour du Fabricant uniquement.",
             "For greater certainty, unless expressly stated otherwise in the Special Terms and Conditions or the Scope of Work, this Agreement is for the manufacture and sale of Modules on an FOB Manufacturer’s yard basis only."
           ]
+        },
+        {
+          "address": "Table 13 · row 153",
+          "cells": ["26. TERMES ET CONDITIONS SPÉCIAUX.", "26. SPECIAL TERMS AND CONDITIONS."]
         },
         {
           "address": "Table 13 · row 156",
@@ -3474,7 +3475,7 @@
         }
       ],
       "expectedCount": 4,
-      "anchorStatus": "partial",
+      "anchorStatus": "current",
       "highlights": []
     },
     "SA-p13": {
@@ -3586,6 +3587,13 @@
       "label": "§§4.1, 4.9 · confidentiality and personal information",
       "records": [
         {
+          "address": "Table 6 · row 19",
+          "cells": [
+            "4.1. Confidentialité. L’entente de confidentialité (NDA) signée pour le Projet régit les renseignements qu’elle couvre. À défaut, les parties protègent les renseignements confidentiels échangés et ne les divulguent qu’avec le consentement écrit de l’autre partie ou lorsque la loi l’exige.",
+            "4.1. Confidentiality. The NDA signed for the Project governs information within its scope. Otherwise, the parties protect exchanged confidential information and disclose it only with the other party’s written consent or as required by law."
+          ]
+        },
+        {
           "address": "Table 6 · row 27",
           "cells": [
             "4.9. Renseignements personnels : Les renseignements personnels échangés sont recueillis, utilisés et conservés uniquement aux fins du Projet, conformément aux lois applicables sur la protection des renseignements personnels (notamment la LPRPDE et, au Québec, la Loi sur la protection des renseignements personnels dans le secteur privé).",
@@ -3594,7 +3602,7 @@
         }
       ],
       "expectedCount": 2,
-      "anchorStatus": "partial",
+      "anchorStatus": "current",
       "highlights": []
     },
     "LOI-p2": {
@@ -3633,10 +3641,17 @@
             "2.2. Nombre de modules : le nombre estimé de modules à fournir est indiqué ci-dessus.",
             "2.2. Number of Modules: the estimated number of modules to be supplied is indicated above."
           ]
+        },
+        {
+          "address": "Table 6 · row 11",
+          "cells": [
+            "2.3. Calendrier indicatif. Les dates indiquées servent uniquement à la planification.",
+            "2.3. Planning dates. The dates shown are for planning only."
+          ]
         }
       ],
       "expectedCount": 7,
-      "anchorStatus": "partial",
+      "anchorStatus": "current",
       "highlights": []
     },
     "AL-p1": {
@@ -4522,6 +4537,10 @@
           ]
         },
         {
+          "address": "Table 6 · row 1",
+          "cells": ["2. PRÉPARATION ET DÉGAGEMENT DU SITE.", "2. SITE PREPARATION AND CLEARING."]
+        },
+        {
           "address": "Table 6 · row 22",
           "cells": [
             "4.1. Transport des modules au site → Par Acheteur/EG, sauf attribution expresse au Fabricant dans les documents contractuels signés.",
@@ -4590,7 +4609,7 @@
         }
       ],
       "expectedCount": 12,
-      "anchorStatus": "partial",
+      "anchorStatus": "current",
       "highlights": []
     },
     "SOW-p5": {
@@ -4985,6 +5004,20 @@
       "label": "§7 Inspections and Documentation",
       "records": [
         {
+          "address": "Table 6 · row 37",
+          "cells": [
+            "7.1. L’équipe de pose remplit une liste MIC par lot d’installation. Les mesures et exceptions propres à chaque module sont consignées dans les feuilles de suite.",
+            "7.1. The set team completes one MIC per installation batch. Record each module’s measurements and exceptions on continuation sheets."
+          ]
+        },
+        {
+          "address": "Table 6 · row 38",
+          "cells": [
+            "7.2. Consigner l’étanchéité au MIC §§8–10 et les raccordements et essais au MIC §§11–13, ou au rapport distinct exigé par le Contrat.",
+            "7.2. Record weatherproofing in MIC §§8–10 and utilities connections and tests in MIC §§11–13, or in a separate report required by the Contract."
+          ]
+        },
+        {
           "address": "Table 6 · row 39",
           "cells": [
             "7.3. Toute déficience est consignée au rapport de déficiences (DPLR).",
@@ -4993,7 +5026,7 @@
         }
       ],
       "expectedCount": 3,
-      "anchorStatus": "partial",
+      "anchorStatus": "current",
       "highlights": []
     },
     "PMRF-p1": {
@@ -6248,10 +6281,26 @@
             "☐",
             "As-built drawings (architectural, structural, mechanical, electrical)"
           ]
+        },
+        {
+          "address": "Table 7 · row 10",
+          "cells": [
+            "Manuels d’exploitation et d’entretien des équipements fournis",
+            "☐",
+            "Operation and maintenance manuals for supplied equipment"
+          ]
+        },
+        {
+          "address": "Table 7 · row 11",
+          "cells": [
+            "WMA et garanties des fournisseurs des équipements fournis",
+            "☐",
+            "WMA and supplier warranties for supplied equipment"
+          ]
         }
       ],
       "expectedCount": 3,
-      "anchorStatus": "partial",
+      "anchorStatus": "current",
       "highlights": []
     },
     "ABDP-p7": {
@@ -6579,10 +6628,17 @@
         {
           "address": "Table 13 · row 1",
           "cells": ["No", "Description", "Resp.", "Échéance / Due"]
+        },
+        {
+          "address": "Table 14 · row 2",
+          "cells": [
+            "Travaux inspectés : [portée]. Réception contractuelle, le cas échéant : [date et preuve]. Éléments ouverts : voir §5 et le DPLR. Le présent rapport consigne l’inspection et la remise des pièces. Le début de la garantie des modules est celui prévu au WMA §2.",
+            "Work inspected: [scope]. Contractual takeover, where applicable: [date and evidence]. Open items: see §5 and the DPLR. This report records inspection and delivery of closeout documents. Module warranty starts under WMA §2."
+          ]
         }
       ],
       "expectedCount": 3,
-      "anchorStatus": "partial",
+      "anchorStatus": "current",
       "highlights": []
     },
     "MDAR-p1": {
@@ -7779,6 +7835,13 @@
       "label": "§5.2 · Payment schedule and change adjustments",
       "records": [
         {
+          "address": "Table 12 · row 1",
+          "cells": [
+            "5.2. Calendrier de Paiement : Les paiements seront effectués conformément au calendrier suivant :\nPour une vente FOB cour, compléter l’échéancier signé avec les jalons convenus de l’usine et de la collecte. Le tableau suit les jalons par défaut du CEC (art. 12). Ajouter des jalons de chantier (pose, mise hors d’eau) seulement si ces services sont inclus à la SOW signée. Inscrire les pourcentages et montants avant la signature.",
+            "5.2. Payment Schedule: Payments shall be made in accordance with the following schedule:\nFor an FOB yard sale, complete the signed schedule with agreed factory and pickup milestones. The table follows the default CEC milestones (§12). Add site milestones (setting, weathertight) only if those services are included in the signed SOW. Enter percentages and amounts before signing."
+          ]
+        },
+        {
           "address": "Table 13 · row 8",
           "cells": [
             "Ajustements et ordres de changement : Tout ordre de changement (CO) ou directive de changement (CD) confirmé sera réglé dans le versement suivant immédiatement sa confirmation écrite ; s’il est confirmé après le versement avant la collecte, il est réglé avec le paiement final. Le CO peut prévoir autrement par écrit.",
@@ -7787,7 +7850,7 @@
         }
       ],
       "expectedCount": 2,
-      "anchorStatus": "partial",
+      "anchorStatus": "current",
       "highlights": []
     },
     "CD-X28-b": {
@@ -7810,6 +7873,13 @@
       "label": "§5.2 · Payment schedule and change adjustments",
       "records": [
         {
+          "address": "Table 12 · row 1",
+          "cells": [
+            "5.2. Calendrier de Paiement : Les paiements seront effectués conformément au calendrier suivant :\nPour une vente FOB cour, compléter l’échéancier signé avec les jalons convenus de l’usine et de la collecte. Le tableau suit les jalons par défaut du CEC (art. 12). Ajouter des jalons de chantier (pose, mise hors d’eau) seulement si ces services sont inclus à la SOW signée. Inscrire les pourcentages et montants avant la signature.",
+            "5.2. Payment Schedule: Payments shall be made in accordance with the following schedule:\nFor an FOB yard sale, complete the signed schedule with agreed factory and pickup milestones. The table follows the default CEC milestones (§12). Add site milestones (setting, weathertight) only if those services are included in the signed SOW. Enter percentages and amounts before signing."
+          ]
+        },
+        {
           "address": "Table 13 · row 8",
           "cells": [
             "Ajustements et ordres de changement : Tout ordre de changement (CO) ou directive de changement (CD) confirmé sera réglé dans le versement suivant immédiatement sa confirmation écrite ; s’il est confirmé après le versement avant la collecte, il est réglé avec le paiement final. Le CO peut prévoir autrement par écrit.",
@@ -7818,7 +7888,7 @@
         }
       ],
       "expectedCount": 2,
-      "anchorStatus": "partial",
+      "anchorStatus": "current",
       "highlights": []
     },
     "CO-X29-b": {
@@ -8969,6 +9039,6 @@
     "title": "ProFab Forms - Latest - 2026-12-03",
     "forms": 39,
     "unverifiedAnchors": 0,
-    "partialAnchors": 14
+    "partialAnchors": 0
   }
 }

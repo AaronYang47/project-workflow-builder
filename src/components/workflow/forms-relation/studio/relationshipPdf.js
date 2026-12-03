@@ -24,6 +24,14 @@ function font(pdf, size, weight = "normal", color = ink) {
 function text(pdf, value, x, y, options) {
   pdf.text(Array.isArray(value) ? value.map(safe) : safe(value), x, y, options);
 }
+// Dark ink on light fills, white on dark fills (WCAG relative luminance).
+function inkOn(hex) {
+  const [r, g, b] = [1, 3, 5].map((i) => {
+    const c = parseInt(hex.slice(i, i + 2), 16) / 255;
+    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b > 0.25 ? ink : "#ffffff";
+}
 function box(pdf, x, y, width, height, color) {
   pdf.setFillColor(color);
   pdf.rect(x, y, width, height, "F");
@@ -100,9 +108,14 @@ function overview(pdf, list, steps, catalog) {
       ? "#ffc17a"
       : links.every((edge) => edge.function === purpose)
         ? (functions[purpose]?.color ?? "#dce9f6")
-        : "#c4cde1";
+        : "#ffffff";
     box(pdf, x + 1, y + 1, grid.cell - 2, grid.cell - 2, fill);
-    font(pdf, 8.1, "bold");
+    if (fill === "#ffffff") {
+      pdf.setDrawColor(ink);
+      pdf.setLineWidth(0.8);
+      pdf.rect(x + 1.4, y + 1.4, grid.cell - 2.8, grid.cell - 2.8, "S");
+    }
+    font(pdf, 8.1, "bold", inkOn(fill));
     text(pdf, links.length, x + grid.cell / 2, y + 10.5, { align: "center" });
   }
   const side = 769;
@@ -110,7 +123,7 @@ function overview(pdf, list, steps, catalog) {
   text(pdf, "Read the matrix", side, 130);
   const guides = [
     "A number counts the links from the row form to the column form.",
-    "Colors identify the business function. Mixed functions use gray.",
+    "Colors identify the business function. Outlined white cells mix functions.",
     "Amber marks a review item or an anchor that needs checking.",
     "The pages that follow list the linked sections of every form.",
   ];
@@ -360,7 +373,7 @@ function detail(pdf, label, list, steps, startPage, catalog) {
     if (y + height > 740) start();
     const review = edge.kind === "review" || edge.kind === "conflict" || anchorWarning(edge, ports);
     if (review || index % 2 === 0) box(pdf, 34, y, 1156, height, review ? reviewColor : "#f4f7fa");
-    box(pdf, 34, y, 3, height, functions[edge.function]?.color ?? "#a1b5d4");
+    box(pdf, 34, y, 3, height, functions[edge.function]?.color ?? "#7d8898");
     font(pdf, 10, "bold");
     text(pdf, edge.id, x.id + 8, y + 13);
     font(pdf, 8, "normal", muted);

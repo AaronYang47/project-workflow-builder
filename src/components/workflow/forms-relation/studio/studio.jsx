@@ -204,6 +204,9 @@ function ConflictRegister({ selected, open, locate, reviewEdges }) {
           <i /> {reviewEdges.filter((edge) => edge.kind === "review").length} review items
         </span>
       </div>
+      {reviewEdges.length === 0 && (
+        <p className="register-empty">No open conflicts or review items in the current forms.</p>
+      )}
       <ol>
         {reviewEdges
           .slice()

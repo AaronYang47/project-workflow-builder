@@ -6,19 +6,21 @@ export const kinds = {
   conflict: { label: "Conflicts", short: "Conflict", color: "#ffc17a" },
   review: { label: "Needs review", short: "Needs review", color: "#d9ba8b" },
 };
+// Twelve hues chosen for the largest separation that works on both the dark map and the
+// white PDF (OKLab ΔE ≥ 13 between any two, normal vision). Gray is shared project data.
 export const functions = {
-  record: { label: "Shared project data", color: "#a1b5d4" },
-  commercial: { label: "Qualification & estimating", color: "#72d6c7" },
-  contract: { label: "Contract scope & precedence", color: "#8eaeff" },
-  payment: { label: "Payments & holdback", color: "#ffc16e" },
-  design: { label: "Design & specifications", color: "#d5adfa" },
-  production: { label: "Production & quality", color: "#82d995" },
-  release: { label: "FOB yard & module release", color: "#61d0f7" },
-  site: { label: "Site delivery & installation", color: "#f29bb3" },
-  safety: { label: "Safety & incidents", color: "#ff947f" },
-  changes: { label: "Changes & revisions", color: "#f4df7d" },
-  warranty: { label: "Warranty & service", color: "#b7c3ff" },
-  closeout: { label: "Closeout & records", color: "#76c9a8" },
+  record: { label: "Shared project data", color: "#7d8898" },
+  commercial: { label: "Qualification & estimating", color: "#51bb9a" },
+  contract: { label: "Contract scope & precedence", color: "#0f74c5" },
+  payment: { label: "Payments & holdback", color: "#cb8055" },
+  design: { label: "Design & specifications", color: "#8567eb" },
+  production: { label: "Production & quality", color: "#349c11" },
+  release: { label: "FOB yard & module release", color: "#30aff8" },
+  site: { label: "Site delivery & installation", color: "#a04c9a" },
+  safety: { label: "Safety & incidents", color: "#dc4269" },
+  changes: { label: "Changes & revisions", color: "#abac1d" },
+  warranty: { label: "Warranty & service", color: "#ba91d8" },
+  closeout: { label: "Closeout & records", color: "#81720e" },
 };
 export const matchesFilters = (edge, filter, purpose) =>
   (!filter || edge.kind === filter) && (!purpose || edge.function === purpose);
