@@ -17,7 +17,7 @@
       "group": "Production",
       "name": "As-Built Documentation Package",
       "pending": false,
-      "sourceHash": "8df6f4af06c68a449c7fa27dabd55e762ce92acae8188138d67d592b4a12dd65"
+      "sourceHash": "744db56eb1fa09c1830afa7448087c6d89e3114c59987d083ca04028f873e8d7"
     },
     "AL": {
       "file": "01_Sales/S_1.03_AL_261202.docx",
@@ -29,13 +29,13 @@
       "sourceHash": "ac0b5b6387f7646d40c43bc8e767e4668aef39f1c36ae34f7ecb8d214042a935"
     },
     "CD": {
-      "file": "05_SD/SD_I_CD_261202.docx",
+      "file": "05_SD/[Updated]_SD_I_CD_261203.docx",
       "step": "SD-I",
-      "edited": false,
+      "edited": true,
       "group": "Supplementary",
       "name": "Change Directive",
       "pending": false,
-      "sourceHash": "f79c8c13632f4007398293565b4661712a6ce56628c61f32684b7bdf851570c4"
+      "sourceHash": "934373aa8d103a5640e3bdb2d42344241d99b92b9fa5615cdbb8a21b0e9a3cb1"
     },
     "CEC": {
       "file": "02_Tech/[Updated]_T_2.03_CEC_261203.docx",
@@ -44,25 +44,25 @@
       "group": "Technical",
       "name": "Cost Estimate Classification",
       "pending": false,
-      "sourceHash": "17ec0209adc572d64a3b461d0c7b221862de398b499bb0d7e3402a645c62ca96"
+      "sourceHash": "5ec8a09108c0ecd95e4df195c1051fbaec5729ec16edd82a9b93394ba6f2b798"
     },
     "CO": {
-      "file": "05_SD/SD_II_CO_261202.docx",
+      "file": "05_SD/[Updated]_SD_II_CO_261203.docx",
       "step": "SD-II",
-      "edited": false,
+      "edited": true,
       "group": "Supplementary",
       "name": "Change Order",
       "pending": false,
-      "sourceHash": "d2612399e39b0bf75c17781ab50563827890c17f302c5225c7147871191f395a"
+      "sourceHash": "898af86410ad8f857fd0e25797a6b6f4d7b39cf0431d85356065e8de21727b58"
     },
     "CSA": {
-      "file": "01_Sales/S_1.09_CSA_261203.docx",
+      "file": "01_Sales/[Updated]_S_1.09_CSA_261203.docx",
       "step": "1.09",
-      "edited": false,
+      "edited": true,
       "group": "Sales",
       "name": "Consultation Service Agreement",
       "pending": false,
-      "sourceHash": "3b31bba535521f40743acda2998098d91e6f7b17bd36bd1118ef910720b2f3e5"
+      "sourceHash": "646a81ddde054181687edfd64896b3ad94aba956d4beb7c151cc411ddc024f34"
     },
     "CSHF": {
       "file": "04_Site/[Updated]_S_4.04_CSHF_261203.docx",
@@ -71,7 +71,7 @@
       "group": "Site · optional",
       "name": "Client Satisfaction & Handover Form",
       "pending": false,
-      "sourceHash": "79f9c704db2a7de11848543dabf54ad677a2f5fb3aaf5b77acd5bc888fe0ba86"
+      "sourceHash": "c02f9cb0359a8c98b8348cc15546499dc348832c2859814826df9b777a53ce64"
     },
     "CT": {
       "file": "05_SD/SD_III_CT_261202.xlsx",
@@ -83,13 +83,13 @@
       "sourceHash": "0cca479203c6b695e31d4b5dbfd7f0befb8d612529f6fb3e1ce4133952791570"
     },
     "DDSS": {
-      "file": "05_SD/SD_VI_DDSS_261202.docx",
+      "file": "05_SD/[Updated]_SD_VI_DDSS_261203.docx",
       "step": "SD-VI",
-      "edited": false,
+      "edited": true,
       "group": "Supplementary",
       "name": "Delegated Design Services Statement",
       "pending": false,
-      "sourceHash": "1a0a35e7aa6d73264dee6a952db350b26b85ffd395167dfa517c3d14955a4dfd"
+      "sourceHash": "315e0c02c09476e2538ed8beeb4b4096c33df7c62aeeccc1a28665d61fd096d1"
     },
     "DPLR": {
       "file": "04_Site/[Updated]_S_4.02_DPLR_261203.docx",
@@ -98,7 +98,7 @@
       "group": "Site · optional",
       "name": "Deficiency & Punch List Report",
       "pending": false,
-      "sourceHash": "d16d3da80d13566b6a1eb6574ba00f85a7562da0fa0389a47029ca1bbf6fac0f"
+      "sourceHash": "767e4cdb63132cb9052b85026da523c07acfbdd6ee968a6655fc0dd945d770d9"
     },
     "FIPCR": {
       "file": "04_Site/[Updated]_S_4.03_FIPCR_261203.docx",
@@ -107,16 +107,16 @@
       "group": "Site · optional",
       "name": "Final Inspection & Project Closeout Report",
       "pending": false,
-      "sourceHash": "a04d465b29aa851ece728d14b4928c1346dd5ab6c2a849c15b4054c54176a7a2"
+      "sourceHash": "06303cf7289851a955f5b5b5a2352c840b6250a28745c8181315ea29abb28354"
     },
     "FS": {
-      "file": "01_Sales/S_1.05_FS_261203.docx",
+      "file": "01_Sales/[Updated]_S_1.05_FS_261203.docx",
       "step": "1.05",
-      "edited": false,
+      "edited": true,
       "group": "Sales",
       "name": "Feasibility Study",
       "pending": false,
-      "sourceHash": "c7182ca395aa9c06e247772122bfe1d7d060dd0c7f913f9e9f8ffde8b01c5309"
+      "sourceHash": "7ed9d0168f778e827fa3b062d886f3d0ebbe550b18488bb55ebdd94ad4505da0"
     },
     "IRF": {
       "file": "05_SD/[Updated]_SD_XII_IRF_261203.docx",
@@ -125,7 +125,7 @@
       "group": "Supplementary",
       "name": "Incident Report Form",
       "pending": false,
-      "sourceHash": "2d35d4fd499af5343752a9264bf2a9fa5c84bce2cae1f6cb0f28406eb648804c"
+      "sourceHash": "89cdccc3f420faeec31150a17cb4b0cd79d0782b228e940af7447508d97ec87b"
     },
     "LOI": {
       "file": "01_Sales/[Updated]_S_1.08_LOI_261203.docx",
@@ -134,7 +134,7 @@
       "group": "Sales",
       "name": "Letter of Intent",
       "pending": false,
-      "sourceHash": "68e081b77e919f206c497869edd036b4502fcf940446933a88c2d0bcf855e0bc"
+      "sourceHash": "f06cba0f0aac2a2c00b2231109c055b42d7894d0b4746517e7258942d136ba7a"
     },
     "MAI": {
       "file": "02_Tech/[Updated]_T_2.07_MAI_261203.docx",
@@ -143,16 +143,16 @@
       "group": "Technical",
       "name": "Module Assembly Instructions",
       "pending": false,
-      "sourceHash": "25c66e2038532e139acac00a53878de67ee2c5daa2822e08ec3ae79ab2a41901"
+      "sourceHash": "0e54deca1bc37529f6efffef1bedd24114d8ba72202496e199a0a01ef294a3c3"
     },
     "MDAR": {
-      "file": "05_SD/SD_VII_MDAR_261202.docx",
+      "file": "05_SD/[Updated]_SD_VII_MDAR_261203.docx",
       "step": "SD-VII",
-      "edited": false,
+      "edited": true,
       "group": "Supplementary",
       "name": "Module Damage Assessment Report",
       "pending": false,
-      "sourceHash": "58fc9b2b1e43f1eea6d1f34095ed2896698128334525df5de05bfac5f3c39c1e"
+      "sourceHash": "80b8a2b2a298287ecf7cde86aa05be95286062423a1cc2dfb557ef04d8f3df49"
     },
     "MIC": {
       "file": "05_SD/[Updated]_SD_IV_MIC_261203.docx",
@@ -161,7 +161,7 @@
       "group": "Supplementary",
       "name": "Module Installation Checklist",
       "pending": false,
-      "sourceHash": "6a7c3893841f0409bc926098744a13cf86bbfdc83e5d0ddf5b25628e537a6ec5"
+      "sourceHash": "7acfb75c73a114bbae67b7e128b2f7ed6e4d0a3da717f2aefd205a83019fa802"
     },
     "MISS": {
       "file": "05_SD/[Updated]_SD_X_MISS_261203.docx",
@@ -170,7 +170,7 @@
       "group": "Supplementary",
       "name": "Module Installation Support Service",
       "pending": false,
-      "sourceHash": "1b61e03c5877c9b8de17166f6a83a1e42041a868f4ed6bac36cd747058a39099"
+      "sourceHash": "8b5b3b9decda7730a72a322860622f6f11033ff9c2d9238cf8461625b2ef1a83"
     },
     "MITR": {
       "file": "03_Prod/[Updated]_P_3.03_MITR_261203.docx",
@@ -179,7 +179,7 @@
       "group": "Production",
       "name": "Module Inspection & Transport Readiness Report",
       "pending": false,
-      "sourceHash": "68d111a0d669bb19485ea3f27c56c0487aecf4b0fde59f193cc58ae1a9adfcc0"
+      "sourceHash": "cebd83ba8084c93869861fef208bbea137a82cb72310b747223c6bccf4556779"
     },
     "MRIR": {
       "file": "04_Site/[Updated]_S_4.01_MRIR_261203.docx",
@@ -188,7 +188,7 @@
       "group": "Site · optional",
       "name": "Module Receipt & Inspection Report",
       "pending": false,
-      "sourceHash": "9f6b50aac6474380f66f15e84be9fd6d6fde787420cefd08e5a405000b9e66ca"
+      "sourceHash": "7eff5557ea67a96156548b5213b4abbaffd1d810075470e7311c8f0ee97f4fb1"
     },
     "MSO": {
       "file": "03_Prod/[Updated]_P_3.02_MSO_261203.docx",
@@ -197,7 +197,7 @@
       "group": "Production",
       "name": "Module Sign-Off",
       "pending": false,
-      "sourceHash": "ff218b57873de7853b5df4c260c8195a42481a5e98d659ee3af33d1f7eed472d"
+      "sourceHash": "a576f625d7f0a2a731af79106814ea783b557b94d97bf0be5a12b42760987d6d"
     },
     "MVR": {
       "file": "03_Prod/[Updated]_P_3.01_MVR_261203.docx",
@@ -206,16 +206,16 @@
       "group": "Production",
       "name": "Module Verification Recap",
       "pending": false,
-      "sourceHash": "0c96a54aab8a6e0df7663b2e900a0449399ac38be5b7e74d5332482d85fa2fee"
+      "sourceHash": "2458bd8711fd80ce6356824fa53bd9f7343f86c218ab47f7df1e4e3243b38e40"
     },
     "NDA": {
-      "file": "01_Sales/S_1.02_NDA_261203.docx",
+      "file": "01_Sales/[Updated]_S_1.02_NDA_261203.docx",
       "step": "1.02",
-      "edited": false,
+      "edited": true,
       "group": "Sales",
       "name": "Non-Disclosure & Electronic Document Transfer Agreement",
       "pending": false,
-      "sourceHash": "dffdca198f2c9038cce9a6ba4e31ce0dba132fa3eb9d3ca852e63eca99e07984"
+      "sourceHash": "1a514c6c38cd2f23b1a1738ad449bba8a119947b262a8fb27761896300e2db73"
     },
     "NOC": {
       "file": "05_SD/[Updated]_SD_VIII_NOC_261203.docx",
@@ -224,16 +224,16 @@
       "group": "Supplementary",
       "name": "Notice of Concern",
       "pending": false,
-      "sourceHash": "213b23f23c4193f7d6494ab41e7c06a6ff41b380b3a014bb615e9d113aa36753"
+      "sourceHash": "60d3fa25803c46cc300478a5a039a76870d4365e5e6ab2124455cab9e98f06ac"
     },
     "PCS": {
-      "file": "01_Sales/S_1.10_PCS_261203.docx",
+      "file": "01_Sales/[Updated]_S_1.10_PCS_261203.docx",
       "step": "1.10",
-      "edited": false,
+      "edited": true,
       "group": "Sales",
       "name": "Pre-Construction Services",
       "pending": false,
-      "sourceHash": "9db0421655831fee094028f23d963ed1232ee448a51f513d53f63f38e5296bf1"
+      "sourceHash": "19f77f2fc12dd3508b9d26d721e1804425761715b869a2747c3b174dca244eaf"
     },
     "PE": {
       "file": "01_Sales/S_1.07_PE_External_261203.docx",
@@ -245,31 +245,31 @@
       "sourceHash": "14bed76cf7c382f482446673dac6d9c89550e6acbea30649e0de7d95efe5b538"
     },
     "PMRF": {
-      "file": "01_Sales/S_1.11_PMRF_V261203.docx",
+      "file": "01_Sales/[Updated]_S_1.11_PMRF_V261203.docx",
       "step": "1.11",
-      "edited": false,
+      "edited": true,
       "group": "Sales",
       "name": "Photography & Media Release Form",
       "pending": false,
-      "sourceHash": "0adb2c57125107c27b6b352a4695f49b0b5f3872e269eddba7cff7c1e1f13875"
+      "sourceHash": "2cec75c4d9fd116048673784d4f91a174f71adf580af91ce12df5215ff312461"
     },
     "PS": {
-      "file": "02_Tech/T_2.01_PS_261202.docx",
+      "file": "02_Tech/[Updated]_T_2.01_PS_261203.docx",
       "step": "2.01",
-      "edited": false,
+      "edited": true,
       "group": "Technical",
       "name": "Project Summary",
       "pending": false,
-      "sourceHash": "9d465ab8de137c8fd397d7cf9ddc7afc3dd7b76e78e8f24e2a8699c051dd32ef"
+      "sourceHash": "0aa287f3e0f6be853a4eaf698d2f3ec2f2c727f86eb2e865739c3dd8e4d6bd0a"
     },
     "PSO": {
-      "file": "02_Tech/T_2.06_PSO_261203.docx",
+      "file": "02_Tech/[Updated]_T_2.06_PSO_261203.docx",
       "step": "2.06",
-      "edited": false,
+      "edited": true,
       "group": "Technical",
       "name": "Product Sign-Off",
       "pending": false,
-      "sourceHash": "eb152e2f1e4232b569447fc2d48bad104b66b84f6d0e6c4117f8b62673ae155a"
+      "sourceHash": "43bb5183d9893b699e046884c7c6ad3001e17002d8f3d4bcdfd348e1af339244"
     },
     "QF": {
       "file": "01_Sales/[Updated]_S_1.01_QF_261203.docx",
@@ -287,16 +287,16 @@
       "group": "Supplementary",
       "name": "Request for Information",
       "pending": false,
-      "sourceHash": "6d06232ccc94dc36614b779bc56311d57791e541c85002838a59cfc2fc094a21"
+      "sourceHash": "ff6ba831ec410200da51d9249aae43acc9296484199b960bcb134df2ea3412f4"
     },
     "RNOC": {
-      "file": "05_SD/SD_IX_RNOC_261202.docx",
+      "file": "05_SD/[Updated]_SD_IX_RNOC_261203.docx",
       "step": "SD-IX",
-      "edited": false,
+      "edited": true,
       "group": "Supplementary",
       "name": "Response to Notice of Concern",
       "pending": false,
-      "sourceHash": "4ee7ea6901ca3a6c926cb64b85db6377b288ea25810de1d5d97f7b6dfb3a103c"
+      "sourceHash": "0c5dd8c22d164615fa0a36610371e53061723aa6622155cf6b9f582d86ade0e2"
     },
     "SA": {
       "file": "02_Tech/[Updated]_T_2.05_SA_261203.docx",
@@ -305,34 +305,34 @@
       "group": "Technical",
       "name": "Sales Agreement",
       "pending": false,
-      "sourceHash": "0a6ff26f5e96236ff426b76b03600678e08ff314e163ff34fda39e9ebc86626a"
+      "sourceHash": "ec024c0217c48b7a9f33648ce183ff6d81a0b980617c948123ae3a359d61ad39"
     },
     "SMRO": {
-      "file": "01_Sales/S_1.04_SMRO_261203.docx",
+      "file": "01_Sales/[Updated]_S_1.04_SMRO_261203.docx",
       "step": "1.04",
-      "edited": false,
+      "edited": true,
       "group": "Sales",
       "name": "Scope & Modular Responsibility Overview",
       "pending": false,
-      "sourceHash": "ab3500f4f0b11adbbb6df44eea699de091203726991cf516413553b7159fc0e1"
+      "sourceHash": "a36c7f6c509a80db8580ebdf275df356b97858800edca8a1a500498087038d25"
     },
     "SOW": {
-      "file": "02_Tech/T_2.02_SOW_261203.docx",
+      "file": "02_Tech/[Updated]_T_2.02_SOW_261203.docx",
       "step": "2.02",
-      "edited": false,
+      "edited": true,
       "group": "Technical",
       "name": "Scope of Work",
       "pending": false,
-      "sourceHash": "2e476cad2c687a45d76f9afb094e5c8295e5a9f9502d8bf495d813278104b10f"
+      "sourceHash": "128d9673de7020176ed07b04b93362f3ee052801621b8aa559463e67a1824663"
     },
     "SSP": {
-      "file": "05_SD/SD_V_SSP_261202.docx",
+      "file": "05_SD/[Updated]_SD_V_SSP_261203.docx",
       "step": "SD-V",
-      "edited": false,
+      "edited": true,
       "group": "Supplementary",
       "name": "Site Safety Plan",
       "pending": false,
-      "sourceHash": "e87a11818b148e477693ae9aa3d6c14625aa11f5adaf016d23947dcd26ef9a75"
+      "sourceHash": "57f84b12e95f2b0c357aa7b0cc05b6b7b9792f1855c94c9a4433548439329107"
     },
     "SSR": {
       "file": "01_Sales/S_1.06_SSR_261203.docx",
@@ -344,13 +344,13 @@
       "sourceHash": "6534ca4ed94791fce11916a1db1209c85042f44e708ba6236c2243357497b0ea"
     },
     "WMA": {
-      "file": "02_Tech/T_2.04_WMA_261203.docx",
+      "file": "02_Tech/[Updated]_T_2.04_WMA_261203.docx",
       "step": "2.04",
-      "edited": false,
+      "edited": true,
       "group": "Technical",
       "name": "Warranty & Maintenance Agreement",
       "pending": false,
-      "sourceHash": "fd9d4b896f3f1895ceddcbaa7bc9336dc4d75a61115593cfb5d7cbe5b540eae4"
+      "sourceHash": "2b489c26e11d6a8b75c767097cd85b6b09824cf391b8b13b7798a1304c8ae6a8"
     },
     "RM": {
       "file": "02_Tech/[Updated]_T_2.08_RM_261203.pdf",
@@ -1282,25 +1282,18 @@
       "basis": "Workflow mapping"
     },
     {
-      "id": "R73",
+      "id": "X55",
       "source": "CO",
       "target": "SA",
-      "fromLabel": "§3.1 · payment before module pickup and stated amount",
+      "fromLabel": "§3.1 · Change settled under SA §5.2 and stated amount",
       "toLabel": "§5.2 signed milestones and §14.1.2 release",
-      "kind": "review",
-      "description": "CO §3.1 ties the change amount to the payment before pickup. SA §5.2 settles confirmed changes in the next installment after written confirmation.",
-      "review": {
-        "title": "Change order settlement timing",
-        "owner": "Finance / management",
-        "status": "Review required",
-        "left": "CO §3.1 settles the change in the payment scheduled before module pickup.",
-        "right": "SA §5.2 settles a confirmed CO or CD in the installment immediately after its written confirmation. Milestone 4 is “Before module pickup”.",
-        "action": "Align the CO §3.1 example with the SA §5.2 change adjustment rule."
-      },
+      "kind": "reference",
+      "description": "CO §3.1 settles the change under SA §5.2: in the instalment right after the CO is confirmed in writing, or with the final payment if confirmed after the pre-pickup instalment.",
+      "review": null,
       "fromKey": "CO-p4",
       "toKey": "SA-p16",
       "function": "payment",
-      "basis": "Scope or term comparison"
+      "basis": "Source cross-reference"
     },
     {
       "id": "R74",
@@ -3175,7 +3168,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier :", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier :", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -3379,8 +3372,8 @@
         {
           "address": "Table 13 · row 7",
           "cells": [
-            "* Le montant indiqué doit être versé en fiducie au cabinet d’avocats du fabricant de modules et sera débloqué trente (30) jours après l’achèvement des travaux, sous réserve des conditions contractuelles.                                     ** Tout ajout ou crédit, tel que précisé dans la directive de modification et l’ordre de modification, donne lieu à un paiement ou à un crédit dans le cadre de ce versement.",
-            "* The specified amount shall be deposited in trust with the modular manufacture’s law firm and released thirty (30) days after completion of the work, subject to the contractual conditions.                                          ** Any addition or credit as specified in the Change Directive and Change Order is payable or creditable on this instalment."
+            "* Le montant indiqué doit être versé en fiducie au cabinet d’avocats du fabricant de modules et sera débloqué trente (30) jours après l’achèvement des travaux, sous réserve des conditions contractuelles.                                     ** Tout ajout ou crédit prévu à un ordre de changement (CO) ou à une directive de changement (CD) est réglé selon le paragraphe « Ajustements et ordres de changement » ci-dessous.",
+            "* The specified amount shall be deposited in trust with the modular manufacture’s law firm and released thirty (30) days after completion of the work, subject to the contractual conditions.                                          ** Any addition or credit under a Change Order (CO) or Change Directive (CD) is settled as set out in “Adjustments and Change Orders” below."
           ]
         }
       ],
@@ -3535,8 +3528,8 @@
         {
           "address": "Table 13 · row 8",
           "cells": [
-            "Ajustements et ordres de changement : Tout ordre de changement (CO) ou directive de changement (CD) confirmé sera réglé dans le versement suivant immédiatement sa confirmation écrite, sauf indication contraire par écrit.",
-            "Adjustments and Change Orders: Any confirmed Change Order (CO) or Change Directive (CD) shall be settled within the instalment immediately following its written confirmation, unless otherwise specified in writing."
+            "Ajustements et ordres de changement : Tout ordre de changement (CO) ou directive de changement (CD) confirmé sera réglé dans le versement suivant immédiatement sa confirmation écrite ; s’il est confirmé après le versement avant la collecte, il est réglé avec le paiement final. Le CO peut prévoir autrement par écrit.",
+            "Adjustments and Change Orders: Any confirmed Change Order (CO) or Change Directive (CD) shall be settled within the instalment immediately following its written confirmation; if confirmed after the pre-pickup instalment, it is settled with the final payment. The CO may provide otherwise in writing."
           ]
         },
         {
@@ -3549,7 +3542,10 @@
       ],
       "expectedCount": 4,
       "anchorStatus": "current",
-      "highlights": ["4. Before module pickup", "4. Avant la collecte des Modules"]
+      "highlights": [
+        "Ajustements et ordres de changement : Tout ordre de changement (CO) ou directive de changement (CD) confirmé sera réglé dans le versement suivant immédiatement sa confirmation écrite ; s’il est confirmé après le versement avant la collecte, il est réglé avec le paiement final. Le CO peut prévoir autrement par écrit.",
+        "Adjustments and Change Orders: Any confirmed Change Order (CO) or Change Directive (CD) shall be settled within the instalment immediately following its written confirmation; if confirmed after the pre-pickup instalment, it is settled with the final payment. The CO may provide otherwise in writing."
+      ]
     },
     "SA-p17": {
       "label": "§14.3.2 · Manufacturer’s Insurance",
@@ -3579,7 +3575,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -5473,7 +5469,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -5910,8 +5906,8 @@
         {
           "address": "Table 6 · row 2",
           "cells": [
-            "3.1. Coût du changement : Les crédits ou coûts additionnels associés à ce changement seront réglés dans le paiement prévu avant la cueillette des modules, conformément au pourcentage applicable à cette étape, sauf indication contraire par écrit.",
-            "3.1. Cost of Change: Any credits or additional costs associated with this Change Order shall be settled within the payment scheduled before module pick-up, in accordance with the applicable percentage at that stage, unless otherwise specified in writing."
+            "3.1. Coût du changement : Les crédits ou coûts additionnels associés à ce changement sont réglés selon l’article 5.2 du Contrat de vente (SA), soit dans le versement suivant immédiatement la confirmation écrite du présent CO, sauf indication contraire par écrit.",
+            "3.1. Cost of Change: Any credits or additional costs associated with this Change Order are settled under Section 5.2 of the Sales Agreement (SA), that is, within the instalment immediately following written confirmation of this Change Order, unless otherwise specified in writing."
           ]
         },
         {
@@ -5929,8 +5925,8 @@
         {
           "address": "Table 6 · row 2",
           "cells": [
-            "3.1. Coût du changement : Les crédits ou coûts additionnels associés à ce changement seront réglés dans le paiement prévu avant la cueillette des modules, conformément au pourcentage applicable à cette étape, sauf indication contraire par écrit.",
-            "3.1. Cost of Change: Any credits or additional costs associated with this Change Order shall be settled within the payment scheduled before module pick-up, in accordance with the applicable percentage at that stage, unless otherwise specified in writing."
+            "3.1. Coût du changement : Les crédits ou coûts additionnels associés à ce changement sont réglés selon l’article 5.2 du Contrat de vente (SA), soit dans le versement suivant immédiatement la confirmation écrite du présent CO, sauf indication contraire par écrit.",
+            "3.1. Cost of Change: Any credits or additional costs associated with this Change Order are settled under Section 5.2 of the Sales Agreement (SA), that is, within the instalment immediately following written confirmation of this Change Order, unless otherwise specified in writing."
           ]
         },
         {
@@ -5952,8 +5948,8 @@
         {
           "address": "Table 6 · row 2",
           "cells": [
-            "3.1. Coût du changement : Les crédits ou coûts additionnels associés à ce changement seront réglés dans le paiement prévu avant la cueillette des modules, conformément au pourcentage applicable à cette étape, sauf indication contraire par écrit.",
-            "3.1. Cost of Change: Any credits or additional costs associated with this Change Order shall be settled within the payment scheduled before module pick-up, in accordance with the applicable percentage at that stage, unless otherwise specified in writing."
+            "3.1. Coût du changement : Les crédits ou coûts additionnels associés à ce changement sont réglés selon l’article 5.2 du Contrat de vente (SA), soit dans le versement suivant immédiatement la confirmation écrite du présent CO, sauf indication contraire par écrit.",
+            "3.1. Cost of Change: Any credits or additional costs associated with this Change Order are settled under Section 5.2 of the Sales Agreement (SA), that is, within the instalment immediately following written confirmation of this Change Order, unless otherwise specified in writing."
           ]
         },
         {
@@ -5966,23 +5962,26 @@
       "highlights": []
     },
     "CO-p4": {
-      "label": "§3.1 · payment before module pickup and stated amount",
+      "label": "§3.1 · Change settled under SA §5.2 and stated amount",
       "records": [
         {
           "address": "Table 6 · row 2",
           "cells": [
-            "3.1. Coût du changement : Les crédits ou coûts additionnels associés à ce changement seront réglés dans le paiement prévu avant la cueillette des modules, conformément au pourcentage applicable à cette étape, sauf indication contraire par écrit.",
-            "3.1. Cost of Change: Any credits or additional costs associated with this Change Order shall be settled within the payment scheduled before module pick-up, in accordance with the applicable percentage at that stage, unless otherwise specified in writing."
+            "3.1. Coût du changement : Les crédits ou coûts additionnels associés à ce changement sont réglés selon l’article 5.2 du Contrat de vente (SA), soit dans le versement suivant immédiatement la confirmation écrite du présent CO, sauf indication contraire par écrit.",
+            "3.1. Cost of Change: Any credits or additional costs associated with this Change Order are settled under Section 5.2 of the Sales Agreement (SA), that is, within the instalment immediately following written confirmation of this Change Order, unless otherwise specified in writing."
           ]
         },
         {
           "address": "Table 6 · row 3",
-          "cells": ["$8,093.00 + taxes"]
+          "cells": ["$ [0.00] + taxes"]
         }
       ],
       "expectedCount": 2,
       "anchorStatus": "current",
-      "highlights": []
+      "highlights": [
+        "3.1. Coût du changement : Les crédits ou coûts additionnels associés à ce changement sont réglés selon l’article 5.2 du Contrat de vente (SA), soit dans le versement suivant immédiatement la confirmation écrite du présent CO, sauf indication contraire par écrit.",
+        "3.1. Cost of Change: Any credits or additional costs associated with this Change Order are settled under Section 5.2 of the Sales Agreement (SA), that is, within the instalment immediately following written confirmation of this Change Order, unless otherwise specified in writing."
+      ]
     },
     "MRIR-p1": {
       "label": "§§2–4 · readiness, delivered modules and inspection",
@@ -6307,7 +6306,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -7450,13 +7449,13 @@
         {
           "address": "Table 6 · row 2",
           "cells": [
-            "3.1. Coût du changement : Les crédits ou coûts additionnels associés à ce changement seront réglés dans le paiement prévu avant la cueillette des modules, conformément au pourcentage applicable à cette étape, sauf indication contraire par écrit.",
-            "3.1. Cost of Change: Any credits or additional costs associated with this Change Order shall be settled within the payment scheduled before module pick-up, in accordance with the applicable percentage at that stage, unless otherwise specified in writing."
+            "3.1. Coût du changement : Les crédits ou coûts additionnels associés à ce changement sont réglés selon l’article 5.2 du Contrat de vente (SA), soit dans le versement suivant immédiatement la confirmation écrite du présent CO, sauf indication contraire par écrit.",
+            "3.1. Cost of Change: Any credits or additional costs associated with this Change Order are settled under Section 5.2 of the Sales Agreement (SA), that is, within the instalment immediately following written confirmation of this Change Order, unless otherwise specified in writing."
           ]
         },
         {
           "address": "Table 6 · row 3",
-          "cells": ["$8,093.00 + taxes"]
+          "cells": ["$ [0.00] + taxes"]
         }
       ],
       "expectedCount": 3,
@@ -7782,8 +7781,8 @@
         {
           "address": "Table 13 · row 8",
           "cells": [
-            "Ajustements et ordres de changement : Tout ordre de changement (CO) ou directive de changement (CD) confirmé sera réglé dans le versement suivant immédiatement sa confirmation écrite, sauf indication contraire par écrit.",
-            "Adjustments and Change Orders: Any confirmed Change Order (CO) or Change Directive (CD) shall be settled within the instalment immediately following its written confirmation, unless otherwise specified in writing."
+            "Ajustements et ordres de changement : Tout ordre de changement (CO) ou directive de changement (CD) confirmé sera réglé dans le versement suivant immédiatement sa confirmation écrite ; s’il est confirmé après le versement avant la collecte, il est réglé avec le paiement final. Le CO peut prévoir autrement par écrit.",
+            "Adjustments and Change Orders: Any confirmed Change Order (CO) or Change Directive (CD) shall be settled within the instalment immediately following its written confirmation; if confirmed after the pre-pickup instalment, it is settled with the final payment. The CO may provide otherwise in writing."
           ]
         }
       ],
@@ -7813,8 +7812,8 @@
         {
           "address": "Table 13 · row 8",
           "cells": [
-            "Ajustements et ordres de changement : Tout ordre de changement (CO) ou directive de changement (CD) confirmé sera réglé dans le versement suivant immédiatement sa confirmation écrite, sauf indication contraire par écrit.",
-            "Adjustments and Change Orders: Any confirmed Change Order (CO) or Change Directive (CD) shall be settled within the instalment immediately following its written confirmation, unless otherwise specified in writing."
+            "Ajustements et ordres de changement : Tout ordre de changement (CO) ou directive de changement (CD) confirmé sera réglé dans le versement suivant immédiatement sa confirmation écrite ; s’il est confirmé après le versement avant la collecte, il est réglé avec le paiement final. Le CO peut prévoir autrement par écrit.",
+            "Adjustments and Change Orders: Any confirmed Change Order (CO) or Change Directive (CD) shall be settled within the instalment immediately following its written confirmation; if confirmed after the pre-pickup instalment, it is settled with the final payment. The CO may provide otherwise in writing."
           ]
         }
       ],
@@ -7832,13 +7831,13 @@
         {
           "address": "Table 6 · row 2",
           "cells": [
-            "3.1. Coût du changement : Les crédits ou coûts additionnels associés à ce changement seront réglés dans le paiement prévu avant la cueillette des modules, conformément au pourcentage applicable à cette étape, sauf indication contraire par écrit.",
-            "3.1. Cost of Change: Any credits or additional costs associated with this Change Order shall be settled within the payment scheduled before module pick-up, in accordance with the applicable percentage at that stage, unless otherwise specified in writing."
+            "3.1. Coût du changement : Les crédits ou coûts additionnels associés à ce changement sont réglés selon l’article 5.2 du Contrat de vente (SA), soit dans le versement suivant immédiatement la confirmation écrite du présent CO, sauf indication contraire par écrit.",
+            "3.1. Cost of Change: Any credits or additional costs associated with this Change Order are settled under Section 5.2 of the Sales Agreement (SA), that is, within the instalment immediately following written confirmation of this Change Order, unless otherwise specified in writing."
           ]
         },
         {
           "address": "Table 6 · row 3",
-          "cells": ["$8,093.00 + taxes"]
+          "cells": ["$ [0.00] + taxes"]
         }
       ],
       "expectedCount": 3,
@@ -7854,7 +7853,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -7886,7 +7885,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8020,7 +8019,7 @@
         },
         {
           "address": "Table 3 · row 3",
-          "cells": ["Notre no de Dossier :", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier :", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8036,11 +8035,7 @@
         },
         {
           "address": "Table 1 · row 11",
-          "cells": [
-            "Notre no de Dossier:",
-            "[#] (primary)\n             [#] (secondary)",
-            "Our File No.:"
-          ]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8056,7 +8051,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier :", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier :", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8072,7 +8067,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier :", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier :", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8088,7 +8083,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8104,7 +8099,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier :", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier :", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8120,7 +8115,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8136,7 +8131,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8152,7 +8147,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier :", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier :", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8168,7 +8163,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8184,7 +8179,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier :", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier :", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8200,7 +8195,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8216,7 +8211,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8232,7 +8227,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8248,7 +8243,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8264,7 +8259,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8280,7 +8275,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8296,7 +8291,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8312,7 +8307,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8328,7 +8323,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier :", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier :", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8344,7 +8339,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier :", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier :", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8360,7 +8355,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier :", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier :", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8376,7 +8371,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8392,7 +8387,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8408,7 +8403,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier :", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier :", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8424,7 +8419,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8440,7 +8435,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier:", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier:", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,
@@ -8456,7 +8451,7 @@
         },
         {
           "address": "Table 4 · row 3",
-          "cells": ["Notre no de Dossier :", "[#] (primary)\n[#] (secondary)", "Our File No.:"]
+          "cells": ["Notre no de Dossier :", "[#]", "Our File No.:"]
         }
       ],
       "expectedCount": 2,

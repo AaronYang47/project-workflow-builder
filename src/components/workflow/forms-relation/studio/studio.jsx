@@ -20,12 +20,8 @@ import {
   GitFork,
   LibraryBig,
   ListFilter,
-  PanelLeftClose,
-  PanelLeftOpen,
-  PanelRightClose,
-  PanelRightOpen,
-  PanelTopClose,
-  PanelTopOpen,
+  ChevronLeft,
+  ChevronUp,
   Search,
   SlidersHorizontal,
   X,
@@ -149,36 +145,29 @@ function readPanels() {
   }
 }
 
-function PanelToggles({ panels, toggle, floating = false }) {
+// Each show/hide control sits on the edge of the workspace that borders what it controls,
+// so it never covers the map and stays reachable when every panel is hidden.
+function EdgeToggles({ panels, toggle }) {
   const items = [
-    ["library", "left panel", PanelLeftOpen, PanelLeftClose],
-    ["header", "top bar", PanelTopOpen, PanelTopClose],
-    ["inspector", "right panel", PanelRightOpen, PanelRightClose],
+    ["library", "left panel", "edge-left", panels.library ? ChevronLeft : ChevronRight],
+    ["header", "top bar", "edge-top", panels.header ? ChevronUp : ChevronDown],
+    ["inspector", "right panel", "edge-right", panels.inspector ? ChevronRight : ChevronLeft],
   ];
-  return (
-    <div
-      className={`panel-toggles ${floating ? "panel-toggles-floating" : ""}`}
-      role="group"
-      aria-label="Show or hide panels"
-    >
-      {items.map(([key, label, Open, Close]) => {
-        const Icon = panels[key] ? Close : Open;
-        const text = `${panels[key] ? "Hide" : "Show"} ${label}`;
-        return (
-          <button
-            key={key}
-            className="icon-button"
-            aria-label={text}
-            title={text}
-            aria-pressed={!panels[key]}
-            onClick={() => toggle(key)}
-          >
-            <Icon size={17} />
-          </button>
-        );
-      })}
-    </div>
-  );
+  return items.map(([key, label, place, Icon]) => {
+    const text = `${panels[key] ? "Hide" : "Show"} ${label}`;
+    return (
+      <button
+        key={key}
+        className={`edge-toggle ${place}`}
+        aria-label={text}
+        title={text}
+        aria-pressed={!panels[key]}
+        onClick={() => toggle(key)}
+      >
+        <Icon size={15} />
+      </button>
+    );
+  });
 }
 
 function Route() {
@@ -498,7 +487,6 @@ function Studio({ stepsHref, assignmentHref, initialForm }) {
   return (
     <div className="forms-studio" aria-label="Forms’ Relation">
       <div className="app-shell">
-        {!showHeader && <PanelToggles panels={panels} toggle={togglePanel} floating />}
         {showHeader && (
           <header className="app-header">
             <div className="brand">
@@ -573,7 +561,6 @@ function Studio({ stepsHref, assignmentHref, initialForm }) {
                 <CloudProjectControls saveOnly readOnly={!canEdit} />
               </div>
             </div>
-            {!mobile && <PanelToggles panels={panels} toggle={togglePanel} />}
           </header>
         )}
 
@@ -588,6 +575,7 @@ function Studio({ stepsHref, assignmentHref, initialForm }) {
             />
           )}
           <main className="workspace">
+            {!mobile && <EdgeToggles panels={panels} toggle={togglePanel} />}
             {page === "map" ? (
               <>
                 <header className="map-header">
