@@ -112,7 +112,7 @@ function overview(pdf, list, steps, catalog) {
     "A number counts the links from the row form to the column form.",
     "Colors identify the business function. Mixed functions use gray.",
     "Amber marks a review item or an anchor that needs checking.",
-    "Use a detail export to read the exact endpoints and source locations.",
+    "The pages that follow list the linked sections of every form.",
   ];
   font(pdf, 10, "normal", muted);
   guides.forEach((line, i) => text(pdf, line, side, 151 + i * 16));
@@ -133,6 +133,165 @@ function overview(pdf, list, steps, catalog) {
     font(pdf, 9.3, "normal", muted);
     text(pdf, `${meta.label} · ${list.filter((edge) => edge.function === key).length}`, x + 17, yy);
   });
+}
+
+const needsReview = (edge, ports) =>
+  edge.kind === "review" || edge.kind === "conflict" || anchorWarning(edge, ports);
+
+/** Each form's own sections, and the forms and sections each one links to or from. */
+function sectionBlocks(list, steps, catalog) {
+  const { forms, ports } = catalog;
+  return sortedForms(steps, catalog).flatMap((code) => {
+    const sections = new Map();
+    // Sections with the same wording are one section; links to the same section of
+    // other forms, in the same direction and color, share one row.
+    const add = (key, label, link) => {
+      const title = ports[key]?.label || label;
+      if (!sections.has(title)) sections.set(title, { label: title, links: new Map() });
+      const review = needsReview(link.edge, ports);
+      const color = review ? "#ffc17a" : (functions[link.edge.function]?.color ?? "#c4cde1");
+      const row = `${link.out}|${link.label}|${color}`;
+      const links = sections.get(title).links;
+      if (!links.has(row))
+        links.set(row, { out: link.out, label: link.label, color, review, codes: [] });
+      if (!links.get(row).codes.includes(link.code)) links.get(row).codes.push(link.code);
+    };
+    for (const edge of list) {
+      if (edge.source === code)
+        add(edge.fromKey, edge.fromLabel, {
+          out: true,
+          code: edge.target,
+          label: edge.toLabel,
+          edge,
+        });
+      if (edge.target === code)
+        add(edge.toKey, edge.toLabel, {
+          out: false,
+          code: edge.source,
+          label: edge.fromLabel,
+          edge,
+        });
+    }
+    if (!sections.size) return [];
+    const count = list.filter((edge) => edge.source === code || edge.target === code).length;
+    return [
+      { code, step: steps[code] || forms[code].step, name: forms[code].name, count, sections },
+    ];
+  });
+}
+
+function arrow(pdf, x, y, out, color) {
+  pdf.setDrawColor(color);
+  pdf.setLineWidth(0.9);
+  const [tail, head] = out ? [x, x + 9] : [x + 9, x];
+  const back = out ? -3 : 3;
+  pdf.line(tail, y, head, y);
+  pdf.line(head, y, head + back, y - 2.6);
+  pdf.line(head, y, head + back, y + 2.6);
+}
+
+function sectionPages(pdf, list, steps, catalog) {
+  const blocks = sectionBlocks(list, steps, catalog);
+  const columns = 3,
+    gap = 26,
+    left = 34,
+    top = 118,
+    bottom = 740;
+  const width = (1156 - gap * (columns - 1)) / columns;
+  const lead = 10.4;
+  let column = 0,
+    y = top;
+  const start = () => {
+    pdf.addPage(pageSize, "landscape");
+    heading(
+      pdf,
+      "Related sections by form",
+      `${blocks.length} forms  ·  Each section lists the forms and sections it links to`,
+    );
+    const legendX = 760;
+    font(pdf, 9, "normal", muted);
+    arrow(pdf, legendX, 79, true, ink);
+    text(pdf, "Sends to", legendX + 14, 82);
+    arrow(pdf, legendX + 70, 79, false, ink);
+    text(pdf, "Receives from", legendX + 84, 82);
+    box(pdf, legendX + 168, 74, 9, 9, "#ffc17a");
+    text(pdf, "Needs review", legendX + 182, 82);
+    column = 0;
+    y = top;
+  };
+  const x = () => left + column * (width + gap);
+  let current = null;
+  const room = (height) => {
+    if (y + height <= bottom) return;
+    if (++column >= columns) start();
+    else y = top;
+    if (!current) return;
+    box(pdf, x(), y, width, 14, "#f0f4f9");
+    font(pdf, 8.5, "bold", muted);
+    text(pdf, `${current.code}  ·  continued`, x() + 6, y + 10);
+    y += 19;
+    if (!currentSection) return;
+    font(pdf, 8.6, "bold");
+    text(pdf, currentSection, x() + 4, y + 8, { lineHeightFactor: 1.2 });
+    y += currentSection.length * lead + 1.5;
+  };
+  let currentSection = null;
+  const measure = (link) => {
+    font(pdf, 8, "bold");
+    const codes = pdf.splitTextToSize(link.codes.join(", "), width - 36);
+    font(pdf, 8, "normal");
+    const single = link.codes.length === 1;
+    const label = pdf.splitTextToSize(safe(link.label), width - (single ? 64 : 36));
+    return { codes, label, single, lines: single ? label.length : codes.length + label.length };
+  };
+  start();
+  for (const block of blocks) {
+    current = null;
+    const first = block.sections.values().next().value;
+    const firstRow = measure(first.links.values().next().value);
+    room(24 + lead * 2 + firstRow.lines * lead);
+    current = block;
+    box(pdf, x(), y, width, 18, "#e6edf5");
+    font(pdf, 10, "bold");
+    text(pdf, block.code, x() + 6, y + 12.5);
+    font(pdf, 8, "normal", muted);
+    const title = pdf.splitTextToSize(safe(`${block.step}  ·  ${block.name}`), width - 110)[0];
+    text(pdf, title, x() + 46, y + 12.3);
+    text(pdf, `${block.count} link${block.count === 1 ? "" : "s"}`, x() + width - 6, y + 12.3, {
+      align: "right",
+    });
+    y += 24;
+    for (const section of block.sections.values()) {
+      font(pdf, 8.6, "bold");
+      const title = pdf.splitTextToSize(safe(section.label), width - 8);
+      const links = [...section.links.values()];
+      const rows = links.map(measure);
+      currentSection = null;
+      room((title.length + 1) * lead + rows[0].lines * lead);
+      font(pdf, 8.6, "bold");
+      text(pdf, title, x() + 4, y + 8, { lineHeightFactor: 1.2 });
+      y += title.length * lead + 1.5;
+      currentSection = title;
+      links.forEach((link, i) => {
+        const row = rows[i];
+        room(row.lines * lead + 2);
+        box(pdf, x() + 6, y + 1.6, 7, 7, link.color);
+        arrow(pdf, x() + 17, y + 5.2, link.out, muted);
+        font(pdf, 8, "bold");
+        text(pdf, row.codes, x() + 31, y + 8, { lineHeightFactor: 1.25 });
+        font(pdf, 8, "normal", link.review ? "#9a5a00" : muted);
+        if (row.single) text(pdf, row.label, x() + 64, y + 8, { lineHeightFactor: 1.25 });
+        else
+          text(pdf, row.label, x() + 31, y + 8 + row.codes.length * lead, {
+            lineHeightFactor: 1.25,
+          });
+        y += row.lines * lead + (row.single ? 0 : 2);
+      });
+      currentSection = null;
+      y += 5;
+    }
+    y += 6;
+  }
 }
 
 const anchorWarning = (edge, ports) =>
@@ -231,8 +390,10 @@ export function buildRelationshipPdf({ mode, list, steps = {}, label, catalog })
     creator: "Falcon Relationship Studio",
   });
   let page = 0;
-  if (mode === "overview") overview(pdf, list, steps, catalog);
-  else if (mode === "grouped") {
+  if (mode === "overview") {
+    overview(pdf, list, steps, catalog);
+    sectionPages(pdf, list, steps, catalog);
+  } else if (mode === "grouped") {
     const groups = Map.groupBy
       ? Map.groupBy(list, (edge) => edge.function)
       : list.reduce(

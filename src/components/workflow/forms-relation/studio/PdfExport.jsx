@@ -16,7 +16,7 @@ export default function PdfExport({ current, steps, onClose }) {
     return () => element.close();
   }, []);
   const options = [
-    ["overview", "Overview · one page"],
+    ["overview", "Overview · matrix and linked sections"],
     ["grouped", "All relationships · sections by function"],
     ["current", `Current view · ${current.length} relationships`],
     ...Object.entries(functions).map(([key, meta]) => [key, meta.label]),
