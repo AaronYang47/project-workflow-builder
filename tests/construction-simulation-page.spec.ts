@@ -619,6 +619,9 @@ test("factory inventory counts each finished module waiting in the yard", async 
 test("the dashboard and playback stay within the viewport on desktop and phone", async ({
   page,
 }) => {
+  // The default run starts today, so its line fill depends on the date (holidays,
+  // the Christmas shutdown). A fixed date keeps the 35% day's line full.
+  await page.clock.setFixedTime(new Date("2026-11-26T12:00:00"));
   await seedE2EWorkflow(page);
   await page.setViewportSize({ width: 1440, height: 800 });
   await page.goto("/construction-simulation");

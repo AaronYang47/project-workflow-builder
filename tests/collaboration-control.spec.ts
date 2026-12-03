@@ -3,6 +3,9 @@ import { seedE2EWorkflow } from "./support/e2e-workflow";
 
 // Live collaboration goes through public Nostr relays, which sometimes rate-limit or drop a connection; retry instead of failing the run on the relay.
 test.describe.configure({ retries: 2 });
+// A followed route can need a first dev-server compile while the suite runs in parallel,
+// plus a relay round trip, so following waits longer than the 5 s default.
+const followTimeout = { timeout: 20_000 };
 
 test("a new computer can explicitly recover control from an offline editor", async ({ page }) => {
   await seedE2EWorkflow(page);
@@ -42,9 +45,11 @@ test("viewer follows the editor's layers and cannot navigate until control is gr
   expect(viewerId).not.toBe(editorId);
 
   await page.locator('[data-workflow-toolbar] a[aria-label="Open Steps Workspace"]').click();
-  await expect.poll(() => new URL(viewer.url()).pathname).toBe("/release-conditions");
+  await expect
+    .poll(() => new URL(viewer.url()).pathname, followTimeout)
+    .toBe("/release-conditions");
   await page.getByRole("link", { name: "L2 · Department Workflow" }).click();
-  await expect.poll(() => new URL(viewer.url()).pathname).toBe("/");
+  await expect.poll(() => new URL(viewer.url()).pathname, followTimeout).toBe("/");
   await expect(page.getByRole("button", { name: "L2 · Detailed Workflow" })).toBeEnabled();
 
   await expect(viewer.getByRole("button", { name: "L1 · High Level" })).toBeDisabled();
@@ -135,14 +140,16 @@ test("viewer follows Conditions and Process & Gantt routes, including late joins
   await viewer.goto(`/?room=${room}&editor=${editorId}`);
   await expect(viewer.getByRole("button", { name: "Take Control", exact: true })).toBeEnabled();
   await page.locator('[data-workflow-toolbar] a[aria-label="Open Steps Workspace"]').click();
-  await expect.poll(() => new URL(viewer.url()).pathname).toBe("/release-conditions");
+  await expect
+    .poll(() => new URL(viewer.url()).pathname, followTimeout)
+    .toBe("/release-conditions");
   await expect(viewer.getByText("Read only", { exact: true })).toBeVisible();
   expect(new URL(viewer.url()).searchParams.get("room")).toBe(room);
   expect(new URL(viewer.url()).searchParams.get("editor")).toBe(editorId);
   await page.getByRole("link", { name: "L2 · Department Workflow" }).click();
-  await expect.poll(() => new URL(viewer.url()).pathname).toBe("/");
+  await expect.poll(() => new URL(viewer.url()).pathname, followTimeout).toBe("/");
   await page.getByRole("link", { name: "Open Process Overview" }).click();
-  await expect.poll(() => new URL(viewer.url()).pathname).toBe("/process-overview");
+  await expect.poll(() => new URL(viewer.url()).pathname, followTimeout).toBe("/process-overview");
   await expect(
     viewer.getByRole("heading", { name: "Process system & schedule", exact: true }),
   ).toBeVisible();
@@ -152,7 +159,7 @@ test("viewer follows Conditions and Process & Gantt routes, including late joins
   const late = await context.newPage();
   await seedE2EWorkflow(late);
   await late.goto(`/?room=${room}&editor=${editorId}`);
-  await expect.poll(() => new URL(late.url()).pathname).toBe("/process-overview");
+  await expect.poll(() => new URL(late.url()).pathname, followTimeout).toBe("/process-overview");
   await late.getByRole("button", { name: "Open Create Step" }).click();
   await expect(late.getByRole("textbox", { name: "New step", exact: true })).toBeDisabled();
   await late.close();
@@ -164,9 +171,9 @@ test("viewer follows Conditions and Process & Gantt routes, including late joins
   await expect(page.getByText("Read only", { exact: true })).toBeVisible();
   // Follow direction reverses with editing control, even across page boundaries.
   await viewer.getByRole("link", { name: "Open Steps Workspace", exact: true }).click();
-  await expect.poll(() => new URL(page.url()).pathname).toBe("/release-conditions");
+  await expect.poll(() => new URL(page.url()).pathname, followTimeout).toBe("/release-conditions");
   await viewer.getByRole("link", { name: "L2 · Department Workflow" }).click();
-  await expect.poll(() => new URL(page.url()).pathname).toBe("/");
+  await expect.poll(() => new URL(page.url()).pathname, followTimeout).toBe("/");
   await viewer.getByRole("button", { name: "L2 · Detailed Workflow" }).click();
   await expect(page.getByRole("button", { name: "L2 · Detailed Workflow" })).toHaveAttribute(
     "aria-pressed",
@@ -240,9 +247,11 @@ test("separate browser sessions can exchange a control request", async ({ browse
     timeout: 20000,
   });
   await page.locator('[data-workflow-toolbar] a[aria-label="Open Steps Workspace"]').click();
-  await expect.poll(() => new URL(viewer.url()).pathname).toBe("/release-conditions");
+  await expect
+    .poll(() => new URL(viewer.url()).pathname, followTimeout)
+    .toBe("/release-conditions");
   await page.getByRole("link", { name: "L2 · Department Workflow" }).click();
-  await expect.poll(() => new URL(viewer.url()).pathname).toBe("/");
+  await expect.poll(() => new URL(viewer.url()).pathname, followTimeout).toBe("/");
   for (const layer of ["L2 · Detailed Workflow", "L1 · High Level"]) {
     await page.getByRole("button", { name: layer }).click();
     await expect(viewer.getByRole("button", { name: layer })).toHaveAttribute(
